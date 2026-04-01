@@ -1,0 +1,57 @@
+### Crear producto
+POST http://localhost:8080/productos
+Content-Type: application/json
+
+{
+  "nombre": "ZAPATILLAS ADIDAS",
+  "codigo": "ZAP002",
+  "descripcion": "ZAPATILLAS DEPORTIVAS",
+  "precio": 129.99,
+  "stock": 50
+}
+
+### Ver todos los productos
+GET http://localhost:8080/productos
+
+### Ver producto por ID
+GET http://localhost:8080/productos/1
+
+### Actualizar producto (completo)
+PUT http://localhost:8080/productos/1
+Content-Type: application/json
+
+{
+  "nombre": "REMERA ROJA",
+  "codigo": "REM003",
+  "descripcion": "REMERA DE ALGODON",
+  "precio": 99.99,
+  "stock": 100
+}
+
+### Actualizar producto (solo precio)
+PATCH http://localhost:8080/productos/1
+Content-Type: application/json
+
+{
+  "precio": 79.99
+}
+
+### Actualizar producto (solo stock)
+PATCH http://localhost:8080/productos/1
+Content-Type: application/json
+
+{
+  "stock": 200
+}
+
+### Actualizar producto (precio y stock)
+PATCH http://localhost:8080/productos/1
+Content-Type: application/json
+
+{
+  "precio": 89.99,
+  "stock": 150
+}
+
+### Eliminar producto (Soft Delete)
+DELETE http://localhost:8080/productos/1
